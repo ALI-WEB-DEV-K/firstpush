@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+.load {
+    width: 100%;
+    height: 100vh;
+    background: #000;
+}
+
+.loader {
+    width: 100px;
+    height: 100px;
+    /* background: #ffff; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    border: 5px solid #dddd;
+    border-top-color: #ff003c;
+    box-shadow: 0 0 20px #ff003c;
+    text-shadow: 0 0 10px #ff003c;
+    color: #ff003c;
+    animation: rotate 0.5s 4;
+}
+
+
+@keyframes rotate {
+    100% {
+        rotate: 360deg;
+    }
+}
+
+
+.loading p {
+    font-size: 22px;
+    font-family: "Orbitron", sans-serif;
+    color: #ff003c;
+    text-shadow: 0 0 10px #ff003c;
+    overflow: hidden;
+    border-right: 1px solid;
+    white-space: nowrap;
+    letter-spacing: 2px;
+    animation: typing 2s steps(17) 1, blink 1s step-end infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+
+    }
+}
+
+/* loader enddddddddddddd */
+
+
+
+
+
+
+
+
+
+
+
+/* NAV............. */
+
+.nav-bar {
+    background: transparent;
+    backdrop-filter: blur(10px);
+    height: auto;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.nav-bar .logo img {
+    width: 60px;
+    height: 50px;
+    /* border: 2px solid yellow; */
+}
+
+.nav-bar .logo .logo-heading {
+    color: #ff003c;
+    font-size: larger;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 600;
+}
+
+.nav-bar .navlist a {
+    text-decoration: none;
+    color: #ff003c;
+    font-weight: 600;
+    font-size: 17px;
+    font-family: "Orbitron", sans-serif;
+}
+
+.nav-bar .navlist li {
+    position: relative;
+}
+
+.nav-bar .navlist li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 0;
+    background-color: #fff;
+    transition: 0.5s;
+}
+
+.nav-bar .navlist li:hover::after {
+    width: 100%;
+}
+
+.neon-btn {
+    border:2px solid #5f27cd;
+    transition: 0.5s;
+    color:#5f27cd;
+    background: #ff023d;
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-family: "Orbitron", sans-serif;
+    outline: none;
+}
+
+.neon-btn:hover {
+    color: #ff003c;
+    background: transparent;
+    font-weight: 500;
+    box-shadow: 0px 0px 10px 5px #ff003c;
+    border: none;
+}
+
+.neonr-btn {
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-family: "Orbitron", sans-serif;
+    background: transparent;
+    color: #ff003c;
+    border:2px solid;
+    transition: 0.5s;
+}
+
+.neonr-btn:hover{
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-family: "Orbitron", sans-serif;
+    background:#ff003c;
+    color: #5f27cd;
+    border:2px solid;
+     box-shadow: 0px 0px 10px 5px #5f27cd;
+}
+
+.contact-p {
+    font-size: 15px;
+    letter-spacing: 1px;
+    font-weight: 450;
+    font-family: "Roboto", sans-serif;
+    color: #ffff;
+}
+
+
+#home {
+    height: 100vh;
+    width: 100%;
+    background-color: green;
+    background: url('logos/pp.jpg') no-repeat right / cover;
+}
+
+
+
+#home .home-txt {
+    width: 46%;
+    height: 15%;
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px 5px hsl(346, 100%, 50%);
+}
+
+
+.home-txt p {
+    font-family: "Orbitron", sans-serif;
+    font-weight: 600;
+    color: #ff003c;
+    letter-spacing: 2px;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: typing-p 4s steps(67) 1;
+    /* background: yellow; */
+}
+
+@keyframes typing-p {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 90%;
+    }
+}
+
+.home-txt p::after {
+    content: '_';
+    font-size: 20px;
+    animation: blink-p 0.7s infinite;
+    color: #ff003c;
+}
+
+@keyframes blink-p {
+    50% {
+        color: transparent;
+    }
+}
+
+
+
+
+
+.btn-group {
+    width: 50%;
+    /* background:greenyellow; */
+}
